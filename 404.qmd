@@ -1,0 +1,5 @@
+---
+title: "Error 404"
+---
+
+Whoops! That page doesn't exist (or may have moved). Try the [home page](/index.html).

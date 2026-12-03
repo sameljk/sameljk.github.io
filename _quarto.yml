@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - projects/lemaths/**   # keeps a hand-written page at /projects/lemaths/ (add the folder yourself)
+
+website:
+  title: "Sam Kay"
+  site-url: https://sam-kay.com
+  favicon: images/favicon.svg
+  open-graph: true
+  navbar:
+    background: white
+    pinned: true
+    search: false
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research/index.qmd
+      - text: Outreach
+        href: outreach/index.qmd
+      - text: Teaching
+        href: teaching/index.qmd
+  page-footer:
+    left: "© 2026 Sam Kay. This website was created with Quarto: [https://quarto.org/docs/websites/](https://quarto.org/docs/websites/)"
+    right:
+      - icon: spotify
+        href: https://open.spotify.com/user/31bth3hr37bn5ezxek6yrz3cke2i
+        aria-label: Spotify
+
+format:
+  html:
+    theme: styles.scss
+    grid:
+      body-width: 1100px
+      margin-width: 100px
+      gutter-width: 1rem
+    toc: false
+    html-math-method: katex
+    link-external-newwindow: true
+    smooth-scroll: true

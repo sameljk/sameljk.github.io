@@ -1,0 +1,44 @@
+---
+title: "Teaching"
+---
+
+
+## Durham University
+
+I am a teaching assistant for:
+
+::: {.entry}
+::: when
+**MATH3101**
+:::
+::: what
+[**Fluid Mechanics III**](https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH3101)
+:::
+:::
+
+and hold tutorials for:
+
+::: {.entry}
+::: when
+**MATH2881**
+:::
+::: what
+[**Mathematical Methods II**](https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH2811)
+:::
+::: when
+**MATH2741**
+:::
+::: what
+[**Methods of Mathematical Physics II**](https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH2741)
+:::
+:::
+
+The mathematical methods course begins with an introduction to vector calculus. To help my students visualise vector fields in 3D space I built some interactive tools via Desmos and VisualPDE. You can check them out on the [resources](resources.html) page.
+
+## Private tutoring
+
+I offer one-to-one maths tutoring for GCSE, A-Level (all exam boards) and first- and second-year undergraduate study. Sessions run online, typically weekly for 1-2 hours, and I tailor them around exam boards, or just building confidence with a specific topic.
+
+Pricing is generally lower than agency rates, and sessions are shaped around what matters to a specific individual rather than a fixed curriculum.
+
+For enquiries, [email me](mailto:samuel.kay@durham.ac.uk) with a quick note on the subject, level and what you’re looking for help with.

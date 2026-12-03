@@ -1,0 +1,254 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I am a teaching assistant for:\n\n\nMATH3101\n\n\nFluid Mechanics III\n\n\nand hold tutorials for:\n\n\nMATH2881\n\n\nMathematical Methods II\n\n\nMATH2741\n\n\nMethods of Mathematical Physics II\n\n\nThe mathematical methods course begins with an introduction to vector calculus. To help my students visualise vector fields in 3D space I built some interactive tools via Desmos and VisualPDE. You can check them out on the resources page."
+  },
+  {
+    "objectID": "teaching.html#current",
+    "href": "teaching.html#current",
+    "title": "Teaching",
+    "section": "",
+    "text": "[Term Year]\n\n\n[Course name], [role: lecturer / demonstrator / TA], [Institution]"
+  },
+  {
+    "objectID": "teaching.html#previous",
+    "href": "teaching.html#previous",
+    "title": "Teaching",
+    "section": "Previous",
+    "text": "Previous\n\n\n[Term Year]\n\n\n[Course name], [role], [Institution]"
+  },
+  {
+    "objectID": "teaching.html#resources",
+    "href": "teaching.html#resources",
+    "title": "Teaching",
+    "section": "Resources",
+    "text": "Resources\n\n[Notes, problem sheets or links go here]"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "When maths is both your job and your hobby, it can sometimes be hard to distinguish between the two. But I would always advise getting involved in a silly project or deciding to build a thing just for fun. Not much can go wrong!\nOver the years I have been involved in many maths-adjacent side projects and have spoken about them in front of a wide variety of audiences. Most of them are documented here, but if there’s a couple missing you can probably find them on my LinkedIn."
+  },
+  {
+    "objectID": "projects/index.html#hours-of-le-maths",
+    "href": "projects/index.html#hours-of-le-maths",
+    "title": "Projects",
+    "section": "24 Hours of Le Maths",
+    "text": "24 Hours of Le Maths\nEach year, Durham University’s maths department hosts a 24-hour maths endurance competition for charity. It’s an exciting opportunity for students to show off not how good they are at maths, but instead how long they may last in competition. Teams of up to four compete by answering as many maths questions correctly as is physically possible in 24 hours.\nThe event has run five times since 2021 and has partnered with Point North for the latter three. Point North are a community foundation that raise funds to be distributed to voluntary organisations and charities in and around County Durham. Since its founding in 1995, Point North has distributed over £70.8 mn in funding to community projects tackling poverty and creating opportunity. £5.7 mn was granted in the 24/25 year alone, reaching almost one million people through support for vital services including food banks, youth activities and employment support.\nVisit the event page Most recent question paper"
+  },
+  {
+    "objectID": "projects/index.html#another-project",
+    "href": "projects/index.html#another-project",
+    "title": "Projects",
+    "section": "[Another project]",
+    "text": "[Another project]\n[Short description and link.]"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email\n\n\nsamuel.kay@durham.ac.uk\n\n\n\n\nDurham office\n\n\nRoom 3015 (third floor), Department of Mathematical Sciences, Upper Mountjoy campus, Stockton Road, Durham, DH1 3LE"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research is in a branch of astrophysical fluid dynamics within the context of the Sun and the solar wind. My main interest lies in magnetic switchbacks: abrupt deflections in the Sun’s surrounding magnetic field that would otherwise be radial.\nThe solar wind is the stream of charged particles that radiate outward from the Sun, and evokes magnetic turbulence as it propagates throughout the solar system. Such disturbances can be measured directly, and has been using spacecraft such as NASA’s Parker Solar Probe and ESA’s Solar Orbiter in recent years. Current observations reveal a surpising abundance of magnetic switchbacks and other fine structures in the near-sun environment (typically ~0.3 AU), but how they arise in nature and how they evolve into the interplanetary medium are widely debated and, in general, not well understood.\nI am currently producing analytic and numeric models of magnetic switchbacks in 3D, later to be compared with and verified by data sourced from ongoing space missions."
+  },
+  {
+    "objectID": "research.html#overview",
+    "href": "research.html#overview",
+    "title": "Research",
+    "section": "",
+    "text": "A short paragraph on what you work on and why it matters. Equations are written with LaTeX, e.g. \\mathbf{B}=\\nabla\\times\\mathbf{A}, or on their own line:\n\n\\frac{\\partial \\mathbf{B}}{\\partial t} = \\nabla\\times(\\mathbf{v}\\times\\mathbf{B})"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nPreprints\n\n[Authors]. [Title]. arXiv (20XX). [arXiv]\n\n\n\nJournal articles\n\n[Authors]. [Title]. [Journal] [Vol], [pages] (20XX). [DOI]"
+  },
+  {
+    "objectID": "research.html#talks-and-posters",
+    "href": "research.html#talks-and-posters",
+    "title": "Research",
+    "section": "Talks and posters",
+    "text": "Talks and posters\n\n\nNovember 2026\n\n\nModelling the Sun, PANDURS, Durham University\n\n\nSeptember 2026\n\n\nMagnetic switchbacks and how to model them, SSXG Solar Science Meeting, Centre for Astrophysics | Harvard & Smithsonian\n\n\nJune 2026\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, S3PARK workshop, Northumbria University\n\n\nJune 2026\n\n\nSwitchbacks 101, North East Group for the Mathematics of Complexity and Multi-Scale Phenomena workshop, Northumbria University\n\n\nJune 2026\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, UKMHD, University of Glasgow"
+  },
+  {
+    "objectID": "research.html#code-and-data",
+    "href": "research.html#code-and-data",
+    "title": "Research",
+    "section": "Code and data",
+    "text": "Code and data\n\n[Repository name]: [one-line description]"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "I am a PhD student in the Department of Mathematical Sciences at Durham University, working on structures in the solar wind—in particular, the formation and evolution of magnetic switchbacks.\nI write and help produce the maths magazine Chalkdust; I have contributed a number of pieces as myself and a number of cryptic crosswords.\nI help organise undergrad-focused events at the university such as a seminar series on both postgraduate and undergraduate research and a 24-hour maths challenge for charity.\nIn my undergrad I co-hosted the popular maths podcast Chalkboard Ultra, where Louie Leventhall and I talked about cool (!) concepts in maths and chatted to PhD candidates and lecturers about their research.\nDuring the summers I have worked as a counsellor at a children’s summer camp in Pennsylvania, USA. I have been the lead pianist and keytar player in various bands, most recently in Quantum Funk Theory (QFT) and Beatles Night Durham."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Sam Kay",
+    "section": "Research interests",
+    "text": "Research interests\n\n[Interest one]\n[Interest two]\n[Interest three]"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Sam Kay",
+    "section": "Education",
+    "text": "Education\n\n\n20XX–20XX\n\n\n[Degree], [Subject], [Institution]\n\n\n\n\n20XX–20XX\n\n\n[Degree], [Subject], [Institution]"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Sam Kay",
+    "section": "News",
+    "text": "News\n\n[Month Year]: [Short news item]\n[Month Year]: [Short news item]"
+  },
+  {
+    "objectID": "teaching.html#durham-university",
+    "href": "teaching.html#durham-university",
+    "title": "Teaching",
+    "section": "",
+    "text": "I am a teaching assistant for:\n\n\nMATH3101\n\n\nFluid Mechanics III\n\n\nand hold tutorials for:\n\n\nMATH2881\n\n\nMathematical Methods II\n\n\nMATH2741\n\n\nMethods of Mathematical Physics II\n\n\nThe mathematical methods course begins with an introduction to vector calculus. To help my students visualise vector fields in 3D space I built some interactive tools via Desmos and VisualPDE. You can check them out on the resources page."
+  },
+  {
+    "objectID": "teaching.html#private-tutoring",
+    "href": "teaching.html#private-tutoring",
+    "title": "Teaching",
+    "section": "Private tutoring",
+    "text": "Private tutoring\nI offer one-to-one maths tutoring for GCSE, A-Level (all exam boards) and first- and second-year undergraduate study. Sessions run online, typically weekly for 1-2 hours, and I tailor them around exam boards, or just building confidence with a specific topic.\nPricing is generally lower than agency rates, and sessions are shaped around what matters to a specific individual rather than a fixed curriculum.\nFor enquiries, email me with a quick note on the subject, level and what you’re looking for help with."
+  },
+  {
+    "objectID": "projects/index.html#chalkdust-magazine",
+    "href": "projects/index.html#chalkdust-magazine",
+    "title": "Projects",
+    "section": "Chalkdust magazine",
+    "text": "Chalkdust magazine\nA magazine for the mathematically curious, typeset and produced twice per year, with 3000 copies distributed across 30+ universities and individuals worldwide. An excellent source of interesting maths and bad puns. Has a great selection of cryptic crosswords.\nIssue 24 out now!"
+  },
+  {
+    "objectID": "projects/index.html#chalkboard-ultra-podcast",
+    "href": "projects/index.html#chalkboard-ultra-podcast",
+    "title": "Projects",
+    "section": "Chalkboard Ultra podcast",
+    "text": "Chalkboard Ultra podcast\nChalkboard Ultra was a podcast ran by myself and Louie Leventhall in our third and fourth year of undergraduate studies. In that time we released 41 episodes, including two Christmas specials, a pi-day special and a leap day special. If you don’t have time to listen to all of them, we also produced two yearly highlights of our favourite bits.\nThe podcast started when we realised there was a barrier between students and lecturers at university; while they were teaching us content, their real research was hidden ‘behind the chalkboard’, so to speak. Louie and I decided to bring more light around their subjects and provide a space for them to talk about their research and, perhaps more generally, their journey as an academic.\nSpotify playlist Purple radio"
+  },
+  {
+    "objectID": "projects/index.html#one-off-appearances",
+    "href": "projects/index.html#one-off-appearances",
+    "title": "Projects",
+    "section": "One-off appearances",
+    "text": "One-off appearances\n\n\nDecember 2026\n\n\nWhat is a maths communicator?, careers panel for maths outreach, Institute of Mathematics and its Applications (IMA)"
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I am a teaching assistant for:\n\n\nMATH3101\n\n\nFluid Mechanics III\n\n\nand hold tutorials for:\n\n\nMATH2881\n\n\nMathematical Methods II\n\n\nMATH2741\n\n\nMethods of Mathematical Physics II\n\n\nThe mathematical methods course begins with an introduction to vector calculus. To help my students visualise vector fields in 3D space I built some interactive tools via Desmos and VisualPDE. You can check them out on the resources page."
+  },
+  {
+    "objectID": "teaching/index.html#durham-university",
+    "href": "teaching/index.html#durham-university",
+    "title": "Teaching",
+    "section": "",
+    "text": "I am a teaching assistant for:\n\n\nMATH3101\n\n\nFluid Mechanics III\n\n\nand hold tutorials for:\n\n\nMATH2881\n\n\nMathematical Methods II\n\n\nMATH2741\n\n\nMethods of Mathematical Physics II\n\n\nThe mathematical methods course begins with an introduction to vector calculus. To help my students visualise vector fields in 3D space I built some interactive tools via Desmos and VisualPDE. You can check them out on the resources page."
+  },
+  {
+    "objectID": "teaching/index.html#private-tutoring",
+    "href": "teaching/index.html#private-tutoring",
+    "title": "Teaching",
+    "section": "Private tutoring",
+    "text": "Private tutoring\nI offer one-to-one maths tutoring for GCSE, A-Level (all exam boards) and first- and second-year undergraduate study. Sessions run online, typically weekly for 1-2 hours, and I tailor them around exam boards, or just building confidence with a specific topic.\nPricing is generally lower than agency rates, and sessions are shaped around what matters to a specific individual rather than a fixed curriculum.\nFor enquiries, email me with a quick note on the subject, level and what you’re looking for help with."
+  },
+  {
+    "objectID": "outreach/index.html",
+    "href": "outreach/index.html",
+    "title": "Outreach",
+    "section": "",
+    "text": "When maths is both your job and your hobby, it can sometimes be hard to distinguish between the two. But I would always advise getting involved in a silly project or deciding to build a thing just for fun. Not much can go wrong!\nOver the years I have been involved in many maths-adjacent side projects and have spoken about them in front of a wide variety of audiences. Most of them are documented here, but if there’s a couple missing you can probably find them on my LinkedIn."
+  },
+  {
+    "objectID": "outreach/index.html#hours-of-le-maths",
+    "href": "outreach/index.html#hours-of-le-maths",
+    "title": "Outreach",
+    "section": "24 Hours of Le Maths",
+    "text": "24 Hours of Le Maths\nEach year, Durham University’s maths department hosts a 24-hour maths endurance competition for charity. It’s an exciting opportunity for students to show off not how good they are at maths, but instead how long they may last in competition. Teams of up to four compete by answering as many maths questions correctly as is physically possible in 24 hours.\nThe event has run five times since 2021 and has partnered with Point North for the latter three. Point North are a community foundation that raise funds to be distributed to voluntary organisations and charities in and around County Durham. Since its founding in 1995, Point North has distributed over £70.8 mn in funding to community projects tackling poverty and creating opportunity. £5.7 mn was granted in the 24/25 year alone, reaching almost one million people through support for vital services including food banks, youth activities and employment support.\nVisit the event page Most recent question paper"
+  },
+  {
+    "objectID": "outreach/index.html#chalkdust-magazine",
+    "href": "outreach/index.html#chalkdust-magazine",
+    "title": "Outreach",
+    "section": "Chalkdust magazine",
+    "text": "Chalkdust magazine\nA magazine for the mathematically curious, typeset and produced twice per year, with 3000 copies distributed across 30+ universities and individuals worldwide. An excellent source of interesting maths and bad puns. Has a great selection of cryptic crosswords.\nIssue 24 out now!"
+  },
+  {
+    "objectID": "outreach/index.html#chalkboard-ultra-podcast",
+    "href": "outreach/index.html#chalkboard-ultra-podcast",
+    "title": "Outreach",
+    "section": "Chalkboard Ultra podcast",
+    "text": "Chalkboard Ultra podcast\nChalkboard Ultra was a podcast ran by myself and Louie Leventhall in our third and fourth year of undergraduate studies. In that time we released 41 episodes, including two Christmas specials, a pi-day special and a leap day special. If you don’t have time to listen to all of them, we also produced two yearly highlights of our favourite bits.\nThe podcast started when we realised there was a barrier between students and lecturers at university; while they were teaching us content, their real research was hidden ‘behind the chalkboard’, so to speak. Louie and I decided to bring more light around their subjects and provide a space for them to talk about their research and, perhaps more generally, their journey as an academic.\nSpotify playlist Purple radio"
+  },
+  {
+    "objectID": "outreach/index.html#one-off-appearances",
+    "href": "outreach/index.html#one-off-appearances",
+    "title": "Outreach",
+    "section": "One-off appearances",
+    "text": "One-off appearances\n\n\nDecember 2026\n\n\nWhat is a maths communicator? Panellist for Institute of Mathematics and its Applications (IMA)\n\n\nPi day 2024\n\n\nThe biggest hand calculation in a century with Matt Parker"
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research is in a branch of astrophysical fluid dynamics within the context of the Sun and the solar wind. My main interest lies in magnetic switchbacks: abrupt deflections in the Sun’s surrounding magnetic field that would otherwise be radial.\nThe solar wind is the stream of charged particles that radiate outward from the Sun, and evokes magnetic turbulence as it propagates throughout the solar system. Such disturbances can be measured directly, and has been using spacecraft such as NASA’s Parker Solar Probe and ESA’s Solar Orbiter in recent years. Current observations reveal a surpising abundance of magnetic switchbacks and other fine structures in the near-sun environment (typically ~0.3 AU), but how they arise in nature and how they evolve into the interplanetary medium are widely debated and, in general, not well understood.\nI am currently producing analytic and numeric models of magnetic switchbacks in 3D, later to be compared with and verified by data sourced from ongoing space missions."
+  },
+  {
+    "objectID": "research/index.html#talks-and-posters",
+    "href": "research/index.html#talks-and-posters",
+    "title": "Research",
+    "section": "Talks and posters",
+    "text": "Talks and posters\n\n\nNovember 2026\n\n\nModelling the Sun, PANDURS, Durham University\n\n\nSeptember 2026\n\n\nMagnetic switchbacks and how to model them, SSXG Solar Science Meeting, Centre for Astrophysics | Harvard & Smithsonian\n\n\nJune 2026\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, S3PARK workshop, Northumbria University\n\n\nJune 2026\n\n\nSwitchbacks 101, North East Group for the Mathematics of Complexity and Multi-Scale Phenomena workshop, Northumbria University\n\n\nJune 2026\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, UKMHD, University of Glasgow"
+  },
+  {
+    "objectID": "teaching/resources.html",
+    "href": "teaching/resources.html",
+    "title": "Teaching > Resources",
+    "section": "",
+    "text": "Add some vector field nonsense here"
+  },
+  {
+    "objectID": "teaching/resources.html#desmos",
+    "href": "teaching/resources.html#desmos",
+    "title": "Teaching > Resources",
+    "section": "",
+    "text": "Add some vector field nonsense here"
+  },
+  {
+    "objectID": "teaching/resources.html#visualpde",
+    "href": "teaching/resources.html#visualpde",
+    "title": "Teaching > Resources",
+    "section": "VisualPDE",
+    "text": "VisualPDE\nAdd some PDE nonsense here."
+  },
+  {
+    "objectID": "outreach/index.html#pandurs",
+    "href": "outreach/index.html#pandurs",
+    "title": "Outreach",
+    "section": "PANDURS 🐼",
+    "text": "PANDURS 🐼\nThe Postgraduate and Undergraduate Research Seminar is run by myself and Charlie Hall. We designed the series for undergraduates to see the research we do at the university, as well as give them the opportunity to give talks on research they may have done themselves or on some general maths-adjacent topic they find interesting. We also provide skills workshops, career panels and poster/presentation help for those working towards a project in their final or penulimate year.\nSeminar webpage"
+  }
+]

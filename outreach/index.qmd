@@ -1,0 +1,64 @@
+---
+title: "Outreach"
+image: ../images/modellingthesun.jpg
+about:
+  template: solana
+  image-shape: round
+  image-width: 13em
+---
+
+When maths is both your job and your hobby, it can sometimes be hard to distinguish between the two. But I would always advise getting involved in a silly project or deciding to build a thing just for fun. Not much can go wrong!
+
+Over the years I have been involved in many maths-adjacent side projects and have spoken about them in front of a wide variety of audiences. Most of them are documented here, but if there's a couple missing you can probably find them on my [LinkedIn](https://www.linkedin.com/in/sam-kay/).
+
+## 24 Hours of Le Maths
+
+Each year, Durham University's maths department hosts a 24-hour maths endurance competition for charity. It’s an exciting opportunity for students to show off not how good they are at maths, but instead how long they may last in competition. Teams of up to four compete by answering as many maths questions correctly as is physically possible in 24 hours.
+
+The event has run five times since 2021 and has partnered with [Point North](https://pointnorth.org.uk/) for the latter three. Point North are a community foundation that raise funds to be distributed to voluntary organisations and charities in and around County Durham. Since its founding in 1995, Point North has distributed over £70.8 mn in funding to community projects tackling poverty and creating opportunity. £5.7 mn was granted in the 24/25 year alone, reaching almost one million people through support for vital services including food banks, youth activities and employment support.
+
+[Visit the event page](lemaths/index.html){.btn .btn-outline-primary .btn-sm}
+[Most recent question paper](lemaths/index.html){.btn .btn-outline-primary .btn-sm}
+
+
+## PANDURS 🐼
+
+The **P**ostgraduate **and** **U**ndergraduate **R**esearch **S**eminar is run by myself and [Charlie Hall](https://www.linkedin.com/in/charles-edward-hall/). We designed the series for undergraduates to see the research we do at the university, as well as give them the opportunity to give talks on research they may have done themselves or on some general maths-adjacent topic they find interesting.
+We also provide skills workshops, career panels and poster/presentation help for those working towards a project in their final or penulimate year.
+
+[Seminar webpage](https://maths.dur.ac.uk/pandurs/){.btn .btn-outline-primary .btn-sm}
+
+
+## Chalkdust magazine
+
+A magazine for the mathematically curious, typeset and produced twice per year, with 3000 copies distributed across [30+ universities](https://chalkdustmagazine.com/blog/chalkdust-issue-24-coming-13-november/) and individuals worldwide. An excellent source of interesting maths and bad puns. Has a great selection of [cryptic crosswords](https://chalkdustmagazine.com/category/regulars/cryptic/).
+
+[Issue 24 out now!](https://chalkdustmagazine.com/){.btn .btn-outline-primary .btn-sm}
+
+
+## Chalkboard Ultra podcast
+
+Chalkboard Ultra was a podcast ran by myself and [Louie Leventhall](https://www.linkedin.com/in/louie-leventhall/) in our third and fourth year of undergraduate studies. In that time we released 41 episodes, including two Christmas specials, a pi-day special and a leap day special. If you don't have time to listen to all of them, we also produced two yearly highlights of our favourite bits.
+
+The podcast started when we realised there was a barrier between students and lecturers at university; while they were teaching us content, their real research was hidden ‘behind the chalkboard’, so to speak. Louie and I decided to bring more light around their subjects and provide a space for them to talk about their research and, perhaps more generally, their journey as an academic.
+
+[Spotify playlist](https://open.spotify.com/playlist/75eCpgJtnLeW2JDWZABrsE?si=e31b3d6e893644c0&nd=1&dlsi=df32cd43aa54434a){.btn .btn-outline-primary .btn-sm}
+[Purple radio](https://www.purpleradio.co.uk/){.btn .btn-outline-primary .btn-sm}
+
+
+## One-off appearances
+
+::: {.entry}
+::: when
+December 2026
+:::
+::: what
+**What is a maths communicator?** Panellist for [Institute of Mathematics and its Applications](https://ima.org.uk/) (IMA)
+:::
+::: when
+Pi day 2024
+:::
+::: what
+**The biggest hand calculation in a century** with [Matt Parker](https://www.youtube.com/watch?v=LIg-6glbLkU)
+:::
+:::

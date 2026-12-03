@@ -1,0 +1,113 @@
+/*-- scss:defaults --*/
+
+// Colours
+$sk-blue:  #0E40B3;
+$sk-dark:  #0A2D7D;
+$sk-tint:  #EEF2FB;
+$ink:         #1F2933;
+$muted:       #5B6776;
+$rule:        #E3E8F0;
+
+$primary:          $sk-blue;
+$body-bg:          #FFFFFF;
+$body-color:       $ink;
+$link-color:       $sk-blue;
+$link-hover-color: $sk-dark;
+
+$navbar-bg: #FFFFFF;
+$navbar-fg: $ink;
+$navbar-hl: $sk-blue;
+
+// ---- Fonts --------------------------------------------------------------
+$web-font-path: "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap";
+@import url($web-font-path);
+
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+$headings-font-family:   "Roboto", Helvetica, Arial, sans-serif;
+$headings-font-weight:   500;
+$headings-color:         $ink;
+$font-size-base:         1.0rem;
+$line-height-base:        1.75;
+$paragraph-margin-bottom: 1.4rem;
+
+
+/*-- scss:rules --*/
+
+// Navbar
+.navbar {
+  border-bottom: 1px solid $rule;
+  box-shadow: none;
+}
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 700;
+  color: $ink;
+}
+.navbar-nav .nav-link {
+  font-family: $headings-font-family;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: $ink;
+  border-bottom: 2px solid transparent;
+}
+.navbar-nav .nav-link:hover { color: $sk-blue; }
+.navbar-nav .nav-link.active {
+  color: $sk-blue;
+  border-bottom-color: $sk-blue;
+}
+
+// Headings
+h1.title { font-weight: 700; 
+  margin-top: 0.5rem;
+}
+main h2 {
+  border-bottom: none;
+  padding-top: 2rem;
+}
+main h2::after {
+  content: "";
+  display: block;
+  width: 5rem;
+  height: 3px;
+  margin-top: 0.35rem;
+  background: $sk-blue;
+}
+main h3 { margin-top: 1.6rem; font-size: 1.2rem; }
+
+main li { margin-bottom: 0.5rem; }
+
+// Maybe I'll need a subtitle one day
+.quarto-title .subtitle, p.subtitle { color: $muted; }
+
+// Links
+a { text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+.entry {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 0.15rem 1.25rem;
+  margin-bottom: 1.3rem;
+}
+.entry .when {
+  color: $muted;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 576px) {
+  .entry { grid-template-columns: 1fr; }
+}
+
+// Footer
+.nav-footer {
+  border-top: 1px solid $rule;
+  font-size: 0.9rem;
+  color: $muted;
+}
+
+// Placeholder text you still need to replace
+.todo {
+  background: $sk-tint;
+  border-left: 3px solid $sk-blue;
+  padding: 0.1rem 0.6rem;
+}
+
+.quarto-about-solana .about-entity { gap: 4rem; }

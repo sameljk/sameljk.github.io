@@ -1,0 +1,7 @@
+/.quarto/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.html.bak
+
+**/*.quarto_ipynb

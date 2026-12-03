@@ -1,0 +1,31 @@
+---
+title: "Home"
+image: images/profilepic.jpeg
+about:
+  template: solana
+  image-shape: round
+  image-width: 13em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:samuel.kay@durham.ac.uk
+    - icon: file-earmark-person
+      text: CV
+      href: files/samkay-cv.pdf
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/sam-kay
+    - icon: github
+      text: GitHub
+      href: https://github.com/sameljk
+---
+
+I am a PhD student in the [Department of Mathematical Sciences](https://www.durham.ac.uk/departments/academic/mathematical-sciences/) at Durham University, working on structures in the solar wind---in particular, the formation and evolution of [magnetic switchbacks](/research/).
+
+I write and help produce the maths magazine [Chalkdust](https://chalkdustmagazine.com); I have contributed a number of pieces [as myself](https://chalkdustmagazine.com/author/sam-kay/) and a number of [cryptic crosswords](https://chalkdustmagazine.com/category/regulars/cryptic/).
+
+I help organise undergrad-focused events at the university such as a [seminar series](https://maths.dur.ac.uk/pandurs/) on both postgraduate and undergraduate research and a [24-hour maths challenge](/outreach/) for charity.
+
+In my undergrad I co-hosted the popular maths podcast [Chalkboard Ultra](/outreach/), where [Louie Leventhall](https://www.linkedin.com/in/louie-leventhall/) and I talked about cool (!) concepts in maths and chatted to PhD candidates and lecturers about their research.
+
+During the summers I have worked as a counsellor at a children's summer camp in Pennsylvania, USA. I have been the lead pianist and keytar player in various bands, most recently in [Quantum Funk Theory](https://www.instagram.com/thequantumfunktheory/) (QFT) and [Beatles Night Durham](https://www.youtube.com/watch?v=WGq0px-lf2c).

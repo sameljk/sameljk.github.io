@@ -1,0 +1,60 @@
+---
+title: "Research"
+---
+
+My research is in a branch of astrophysical fluid dynamics within the context of the Sun and the solar wind. My main interest lies in **magnetic switchbacks**: abrupt deflections in the Sun’s surrounding magnetic field that would otherwise be radial.
+
+The solar wind is the stream of charged particles that radiate outward from the Sun, and evokes magnetic turbulence as it propagates throughout the solar system. Such disturbances can be measured directly, and has been using spacecraft such as NASA's [Parker Solar Probe](https://science.nasa.gov/mission/parker-solar-probe/) and ESA's [Solar Orbiter](https://www.esa.int/missions/about-us/directorates/science/solar-orbiter) in recent years.
+Current observations reveal a surpising abundance of magnetic switchbacks and other fine structures in the near-sun environment (typically ~0.3 AU), but how they arise in nature and how they evolve into the interplanetary medium are widely debated and, in general, not well understood.
+
+I am currently producing analytic and numeric models of magnetic switchbacks in 3D, later to be compared with and verified by data sourced from ongoing space missions.
+
+
+<!-- ## Publications
+
+### Preprints
+
+1. [Authors]. **[Title]**. *arXiv* (20XX). [[arXiv](https://arxiv.org/)]
+
+### Journal articles
+
+1. [Authors]. **[Title]**. *[Journal]* **[Vol]**, [pages] (20XX). [[DOI](https://doi.org/)] -->
+
+## Talks and posters
+
+::: {.entry}
+::: when
+November 2026
+:::
+::: what
+**Modelling the Sun**, [PANDURS](https://maths.dur.ac.uk/pandurs), Durham University
+:::
+::: when
+September 2026
+:::
+::: what
+**Magnetic switchbacks and how to model them**, [SSXG Solar Science Meeting](https://www.cfa.harvard.edu/), Centre for Astrophysics | Harvard & Smithsonian
+:::
+::: when
+June 2026
+:::
+::: what
+**Analytic, axisymmetric solutions for magnetic switchbacks**, [S3PARK](https://www.northumbria.ac.uk/about-us/our-schools/school-of-engineering-physics-and-mathematics/s3park-workshop/) workshop, Northumbria University
+:::
+::: when
+June 2026
+:::
+::: what
+**Switchbacks 101**, [North East Group for the Mathematics of Complexity and Multi-Scale Phenomena](https://www.northumbria.ac.uk/research/research-a-z/mathematics-of-complex-and-nonlinear-phenomena/north-east-group-for-the-mathematics-of-complexity-and-multi-scale-phenomena/) workshop, Northumbria University
+:::
+::: when
+June 2026
+:::
+::: what
+**Analytic, axisymmetric solutions for magnetic switchbacks**, [UKMHD](https://www.gla.ac.uk/schools/mathematicsstatistics/eventsandseminars/workshopsandconferences/ukmhd2026/), University of Glasgow
+:::
+:::
+
+<!-- ## Code and data
+
+- [[Repository name]](https://github.com/sameljk): [one-line description] -->
