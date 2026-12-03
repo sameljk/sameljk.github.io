@@ -33,6 +33,8 @@ and hold tutorials for:
 :::
 :::
 
+### Resources
+
 The mathematical methods course begins with an introduction to vector calculus. To help my students visualise vector fields in 3D space I built some interactive tools via Desmos and VisualPDE. You can check them out on the [resources](resources.html) page.
 
 ## Private tutoring

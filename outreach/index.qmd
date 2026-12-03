@@ -5,6 +5,8 @@ about:
   template: solana
   image-shape: round
   image-width: 13em
+toc: false
+toc-title: "Here you can find..."
 ---
 
 When maths is both your job and your hobby, it can sometimes be hard to distinguish between the two. But I would always advise getting involved in a silly project or deciding to build a thing just for fun. Not much can go wrong!

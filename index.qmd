@@ -21,11 +21,31 @@ about:
 ---
 
 I am a PhD student in the [Department of Mathematical Sciences](https://www.durham.ac.uk/departments/academic/mathematical-sciences/) at Durham University, working on structures in the solar wind---in particular, the formation and evolution of [magnetic switchbacks](/research/).
+My research focuses on developing analytic and numeric models of such events. More details can be found on the [research page](/research/).
 
-I write and help produce the maths magazine [Chalkdust](https://chalkdustmagazine.com); I have contributed a number of pieces [as myself](https://chalkdustmagazine.com/author/sam-kay/) and a number of [cryptic crosswords](https://chalkdustmagazine.com/category/regulars/cryptic/).
+I enjoy getting involved with maths-adjacent outreach projects for young people, academics, the general public and everyone in between.
+As a result, I have helped run programs at the [Royal Institution](https://www.rigb.org), appeared on a careers panel for the [Institute of Mathematics and its Applications](https://ima.org.uk) and am part of the editorial team for [Chalkdust magazine](https://chalkdustmagazine.com).
 
-I help organise undergrad-focused events at the university such as a [seminar series](https://maths.dur.ac.uk/pandurs/) on both postgraduate and undergraduate research and a [24-hour maths challenge](/outreach/) for charity.
 
-In my undergrad I co-hosted the popular maths podcast [Chalkboard Ultra](/outreach/), where [Louie Leventhall](https://www.linkedin.com/in/louie-leventhall/) and I talked about cool (!) concepts in maths and chatted to PhD candidates and lecturers about their research.
+### University enrichment
 
-During the summers I have worked as a counsellor at a children's summer camp in Pennsylvania, USA. I have been the lead pianist and keytar player in various bands, most recently in [Quantum Funk Theory](https://www.instagram.com/thequantumfunktheory/) (QFT) and [Beatles Night Durham](https://www.youtube.com/watch?v=WGq0px-lf2c).
+I am passionate about bringing the wider undergraduate community together at the university, which is why I help organise various undergraduate-focused events during the term time.
+[Charlie Hall](https://www.linkedin.com/in/charles-edward-hall/) and I set up [PANDURS](https://maths.dur.ac.uk/pandurs/), the university's first seminar series driven by undergraduate students who want to engage with the research community. We host weekly talks and set up skills workshops, career panels and poster/presentation workshops.
+
+I take the liberty of spearheading the university's [24-hour maths challenge](/outreach/) in which teams of up to four compete to answer the most maths questions correctly in 24 hours, all in aid of raising money for charity.
+With (lots of) help from fellow PhD students and some lecturers, we design a question paper and hand out prizes for the most points achieved, the most money raised and the best chef.
+
+
+### Maths outreach
+
+I write and help produce the maths magazine [Chalkdust](https://chalkdustmagazine.com); I have contributed a number of pieces [as myself](https://chalkdustmagazine.com/author/sam-kay/) and a number of cryptic crosswords as [not myself](https://chalkdustmagazine.com/category/regulars/cryptic/).
+You can read our latest issue online for free or at your local maths department.
+
+During my undergrad I co-hosted the popular maths podcast [Chalkboard Ultra](/outreach/), where [Louie Leventhall](https://www.linkedin.com/in/louie-leventhall/) and I talked about cool (!) concepts in maths and chatted to PhD candidates and lecturers about their research.
+
+
+### on top of it all...
+
+I have spent multiple summers working as a counsellor at a children's summer camp in Pennsylvania, USA. I have been the lead pianist and keytar player in various bands, most recently in [Quantum Funk Theory](https://www.instagram.com/thequantumfunktheory/) (QFT) and [Beatles Night Durham](https://www.youtube.com/watch?v=WGq0px-lf2c).
+
+My out-of-office hours are Wednesdays 8-11pm at [Ye Olde Elm Tree pub quiz](https://lovedurham.ac.uk).
