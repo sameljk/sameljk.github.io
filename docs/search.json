@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "teaching/resources.html",
+    "href": "teaching/resources.html",
+    "title": "Teaching > Resources",
+    "section": "",
+    "text": "Add some vector field nonsense here"
+  },
+  {
+    "objectID": "teaching/resources.html#desmos",
+    "href": "teaching/resources.html#desmos",
+    "title": "Teaching > Resources",
+    "section": "",
+    "text": "Add some vector field nonsense here"
+  },
+  {
+    "objectID": "teaching/resources.html#visualpde",
+    "href": "teaching/resources.html#visualpde",
+    "title": "Teaching > Resources",
+    "section": "VisualPDE",
+    "text": "VisualPDE\nAdd some PDE nonsense here."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research is in a branch of astrophysical fluid dynamics within the context of the Sun and the solar wind. My main interest lies in better understanding magnetic switchbacks: abrupt deflections in the Sun’s surrounding magnetic field that would otherwise be radial.\nThe solar wind is the stream of charged particles that radiate outward from the Sun, and evokes magnetic turbulence as it propagates throughout the solar system. Such disturbances can be measured directly, and has been using spacecraft such as NASA’s Parker Solar Probe and ESA’s Solar Orbiter in recent years. Current observations reveal a surpising abundance of magnetic switchbacks and other fine structures in the near-sun environment (typically ~0.3 AU), but how they arise in nature and how they evolve into the interplanetary medium are widely debated and, in general, not well understood.\nMy current focus is producing analytic and numeric models of magnetic switchbacks in 3D, later to be compared with and verified by data sourced from ongoing space missions."
+  },
+  {
+    "objectID": "research/index.html#talks-and-posters",
+    "href": "research/index.html#talks-and-posters",
+    "title": "Research",
+    "section": "Talks and posters",
+    "text": "Talks and posters\n\n\nNovember 2026\n\n\nModelling the Sun, PANDURS, Durham University\n\n\nSeptember 2026\n\n\nMagnetic switchbacks and how to model them, SSXG Solar Science Meeting, Centre for Astrophysics | Harvard & Smithsonian\n\n\n\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, S3PARK workshop, Northumbria University\n\n\nJune 2026\n\n\nSwitchbacks 101, North East Group for the Mathematics of Complexity and Multi-Scale Phenomena workshop, Northumbria University\n\n\n\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, UKMHD, University of Glasgow"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "I am a PhD student in the Department of Mathematical Sciences at Durham University, working on structures in the solar wind—in particular, the formation and evolution of magnetic switchbacks. My research focuses on developing analytic and numeric models of such events. More details can be found on the research page.\nI enjoy getting involved with maths-adjacent outreach projects for young people, academics, the general public and everyone in between. As a result, I have helped run programs at the Royal Institution, appeared on a careers panel for the Institute of Mathematics and its Applications and am part of the editorial team for Chalkdust magazine.\n\nUniversity enrichment\nI am passionate about bringing the wider undergraduate community together at the university, which is why I help organise various undergraduate-focused events during the term time. Charlie Hall and I set up PANDURS, the university’s first seminar series driven by undergraduate students who want to engage with the research community. We host weekly talks and set up skills workshops, career panels and poster/presentation workshops.\nI take the liberty of spearheading the university’s 24-hour maths challenge in which teams of up to four compete to answer the most maths questions correctly in 24 hours, all in aid of raising money for charity. With (lots of) help from fellow PhD students and some lecturers, we design a question paper and hand out prizes for the most points achieved, the most money raised and the best chef.\n\n\nMaths outreach\nI write and help produce the maths magazine Chalkdust; I have contributed a number of pieces as myself and a number of cryptic crosswords as not myself. You can read our latest issue online for free or at your local maths department.\nDuring my undergrad I co-hosted the popular maths podcast Chalkboard Ultra, where Louie Leventhall and I talked about cool (!) concepts in maths and chatted to PhD candidates and lecturers about their research.\n\n\non top of it all…\nI have spent multiple summers working as a counsellor at a children’s summer camp in Pennsylvania, USA. I have been the lead pianist and keytar player in various bands, most recently in Quantum Funk Theory (QFT) and Beatles Night Durham.\nMy out-of-office hours are Wednesdays 8-11pm at Ye Olde Elm Tree pub quiz."
+  },
+  {
     "objectID": "outreach/index.html",
     "href": "outreach/index.html",
     "title": "Outreach",
@@ -25,7 +67,7 @@
     "href": "outreach/index.html#chalkdust-magazine",
     "title": "Outreach",
     "section": "Chalkdust magazine",
-    "text": "Chalkdust magazine\nA magazine for the mathematically curious, typeset and produced twice per year, with 3000 copies distributed across 30+ universities and individuals worldwide. An excellent source of interesting maths and bad puns. Has a great selection of cryptic crosswords.\nIssue 24 out now!"
+    "text": "Chalkdust magazine\n\nA magazine for the mathematically curious, typeset and produced twice per year, with 3000 copies distributed across 30+ universities and individuals worldwide. An excellent source of interesting maths and bad puns. Has a great selection of cryptic crosswords.\nIssue 24 out now!"
   },
   {
     "objectID": "outreach/index.html#chalkboard-ultra-podcast",
@@ -39,7 +81,7 @@
     "href": "outreach/index.html#one-off-appearances",
     "title": "Outreach",
     "section": "One-off appearances",
-    "text": "One-off appearances\n\n\nDecember 2026\n\n\nWhat is a maths communicator? Panellist for Institute of Mathematics and its Applications (IMA)\n\n\nPi day 2024\n\n\nThe biggest hand calculation in a century with Matt Parker"
+    "text": "One-off appearances\n\n\n\nDecember 2026\n\n\nWhat is a maths communicator? Panellist for Institute of Mathematics and its Applications (IMA)\n\n\nPi day 2024\n\n\nThe biggest hand calculation in a century with Matt Parker"
   },
   {
     "objectID": "teaching/index.html",
@@ -61,47 +103,5 @@
     "title": "Teaching",
     "section": "Private tutoring",
     "text": "Private tutoring\nI offer one-to-one maths tutoring for GCSE, A-Level (all exam boards) and first- and second-year undergraduate study. Sessions run online, typically weekly for 1-2 hours, and I tailor them around exam boards, or just building confidence with a specific topic.\nPricing is generally lower than agency rates, and sessions are shaped around what matters to a specific individual rather than a fixed curriculum.\nFor enquiries, email me with a quick note on the subject, level and what you’re looking for help with."
-  },
-  {
-    "objectID": "research/index.html",
-    "href": "research/index.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research is in a branch of astrophysical fluid dynamics within the context of the Sun and the solar wind. My main interest lies in better understanding magnetic switchbacks: abrupt deflections in the Sun’s surrounding magnetic field that would otherwise be radial.\nThe solar wind is the stream of charged particles that radiate outward from the Sun, and evokes magnetic turbulence as it propagates throughout the solar system. Such disturbances can be measured directly, and has been using spacecraft such as NASA’s Parker Solar Probe and ESA’s Solar Orbiter in recent years. Current observations reveal a surpising abundance of magnetic switchbacks and other fine structures in the near-sun environment (typically ~0.3 AU), but how they arise in nature and how they evolve into the interplanetary medium are widely debated and, in general, not well understood.\nMy current focus is producing analytic and numeric models of magnetic switchbacks in 3D, later to be compared with and verified by data sourced from ongoing space missions."
-  },
-  {
-    "objectID": "research/index.html#talks-and-posters",
-    "href": "research/index.html#talks-and-posters",
-    "title": "Research",
-    "section": "Talks and posters",
-    "text": "Talks and posters\n\n\nNovember 2026\n\n\nModelling the Sun, PANDURS, Durham University\n\n\nSeptember 2026\n\n\nMagnetic switchbacks and how to model them, SSXG Solar Science Meeting, Centre for Astrophysics | Harvard & Smithsonian\n\n\n\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, S3PARK workshop, Northumbria University\n\n\nJune 2026\n\n\nSwitchbacks 101, North East Group for the Mathematics of Complexity and Multi-Scale Phenomena workshop, Northumbria University\n\n\n\n\n\nAnalytic, axisymmetric solutions for magnetic switchbacks, UKMHD, University of Glasgow"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
-    "section": "",
-    "text": "I am a PhD student in the Department of Mathematical Sciences at Durham University, working on structures in the solar wind—in particular, the formation and evolution of magnetic switchbacks. My research focuses on developing analytic and numeric models of such events. More details can be found on the research page.\nI enjoy getting involved with maths-adjacent outreach projects for young people, academics, the general public and everyone in between. As a result, I have helped run programs at the Royal Institution, appeared on a careers panel for the Institute of Mathematics and its Applications and am part of the editorial team for Chalkdust magazine.\n\nUniversity enrichment\nI am passionate about bringing the wider undergraduate community together at the university, which is why I help organise various undergraduate-focused events during the term time. Charlie Hall and I set up PANDURS, the university’s first seminar series driven by undergraduate students who want to engage with the research community. We host weekly talks and set up skills workshops, career panels and poster/presentation workshops.\nI take the liberty of spearheading the university’s 24-hour maths challenge in which teams of up to four compete to answer the most maths questions correctly in 24 hours, all in aid of raising money for charity. With (lots of) help from fellow PhD students and some lecturers, we design a question paper and hand out prizes for the most points achieved, the most money raised and the best chef.\n\n\nMaths outreach\nI write and help produce the maths magazine Chalkdust; I have contributed a number of pieces as myself and a number of cryptic crosswords as not myself. You can read our latest issue online for free or at your local maths department.\nDuring my undergrad I co-hosted the popular maths podcast Chalkboard Ultra, where Louie Leventhall and I talked about cool (!) concepts in maths and chatted to PhD candidates and lecturers about their research.\n\n\non top of it all…\nI have spent multiple summers working as a counsellor at a children’s summer camp in Pennsylvania, USA. I have been the lead pianist and keytar player in various bands, most recently in Quantum Funk Theory (QFT) and Beatles Night Durham.\nMy out-of-office hours are Wednesdays 8-11pm at Ye Olde Elm Tree pub quiz."
-  },
-  {
-    "objectID": "teaching/resources.html",
-    "href": "teaching/resources.html",
-    "title": "Teaching > Resources",
-    "section": "",
-    "text": "Add some vector field nonsense here"
-  },
-  {
-    "objectID": "teaching/resources.html#desmos",
-    "href": "teaching/resources.html#desmos",
-    "title": "Teaching > Resources",
-    "section": "",
-    "text": "Add some vector field nonsense here"
-  },
-  {
-    "objectID": "teaching/resources.html#visualpde",
-    "href": "teaching/resources.html#visualpde",
-    "title": "Teaching > Resources",
-    "section": "VisualPDE",
-    "text": "VisualPDE\nAdd some PDE nonsense here."
   }
 ]

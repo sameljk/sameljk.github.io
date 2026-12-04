@@ -13,7 +13,7 @@ $primary:          $sk-blue;
 $body-bg:          #FFFFFF;
 $body-color:       $ink;
 $link-color:       $sk-blue;
-$link-hover-color: $sk-dark;
+$link-hover-color: $sk-blue;
 
 $navbar-bg: #FFFFFF;
 $navbar-fg: $ink;
@@ -24,7 +24,7 @@ $web-font-path: "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;70
 @import url($web-font-path);
 
 $font-family-sans-serif: "Source Sans 3", "Source Sans Pro", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-$headings-font-family:   "Roboto", Helvetica, Arial, sans-serif;
+$headings-font-family:   "Source Sans 3", Helvetica, Arial, sans-serif;
 $headings-font-weight:   500;
 $headings-color:         $ink;
 $font-size-base:         1.0rem;
@@ -77,17 +77,81 @@ main h3 { margin-top: 1.6rem; font-size: 1.2rem; }
 
 main li { margin-bottom: 0.5rem; }
 
+// Phone text alignment becuase solana stops working for some reason?
+
+$solana: "body div.quarto-about-solana .about-entity";
+
+@media (max-width: 990px) {
+  #{$solana} {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  #{$solana} .about-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 0.8em;
+    row-gap: 0.8em;
+    width: auto;
+    padding-bottom: 1.2em;
+  }
+  #{$solana} .about-link {
+    font-size: 0.9em;
+    padding: 0.35em 0.9em;
+    text-align: left;
+    border-radius: 4px;
+  }
+  #{$solana} .about-image {
+    align-self: center;
+    margin: 2.5rem 0 1rem;
+    max-width: 70%;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+  }
+}
+
+// Photos alongisde text
+$photo-width: 15em;
+.side-image {
+  float: right;
+  width: $photo-width;
+  max-width: 40%;
+  margin-right: -18rem;
+  border-radius: 50%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+.side-image-original {
+  float: right;
+  width: $photo-width;
+  max-width: 40%;
+  margin-right: -18rem;
+  border-radius: 10%;
+  object-fit: cover;
+}
+
 // Maybe I'll need a subtitle one day
 .quarto-title .subtitle, p.subtitle { color: $muted; }
 
 // Links
-a { text-decoration-thickness: 2px; text-underline-offset: 2px;}
+main a, .nav-footer a {
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: $sk-tint;
+  transition: text-decoration-color 0.15s;
+}
+main a:hover, .nav-footer a:hover {
+  text-decoration-color: $sk-blue;
+}
+main a:hover { color: $sk-blue; }
 
 $about-link: ".quarto-about-solana .about-entity .about-links a.about-link";
 
 #{$about-link} {
   font-family: $headings-font-family;
-  font-weight: 400;
+  font-weight: 600;
   padding: 0.45em 1em;
   border-radius: 8px;
   transition: background-color .15s, color .15s, border-color .15s, transform .15s, box-shadow .15s;

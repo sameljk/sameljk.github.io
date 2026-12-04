@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: docs
   resources:
-    - projects/lemaths/**   # keeps a hand-written page at /projects/lemaths/ (add the folder yourself)
+    - files/**
 
 website:
   title: "Sam Kay"
